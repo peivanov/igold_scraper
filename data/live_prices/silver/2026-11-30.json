@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-11-30T20:41:47.746000",
+    "date": "2026-11-30",
+    "metal": "XAG",
+    "metal_name": "silver",
+    "source": "Live XAG/EUR Market Data",
+    "platform": "MarketData",
+    "spread_profile": "standard",
+    "prices": {
+      "eur_per_oz": {
+        "bid": 39.5,
+        "ask": 39.55,
+        "mid": 39.53,
+        "spread": 11.4
+      },
+      "eur_per_gram": {
+        "bid": 1.27,
+        "ask": 1.27,
+        "mid": 1.27
+      }
+    }
+  }
+]
