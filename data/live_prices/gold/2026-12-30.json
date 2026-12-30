@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-12-30T15:57:44.804000",
+    "date": "2026-12-30",
+    "metal": "XAU",
+    "metal_name": "gold",
+    "source": "Live XAU/EUR Market Data",
+    "platform": "MarketData",
+    "spread_profile": "standard",
+    "prices": {
+      "eur_per_oz": {
+        "bid": 3330.68,
+        "ask": 3331.22,
+        "mid": 3330.95,
+        "spread": 12.2
+      },
+      "eur_per_gram": {
+        "bid": 107.08,
+        "ask": 107.1,
+        "mid": 107.09
+      }
+    }
+  }
+]
